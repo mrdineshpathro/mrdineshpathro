@@ -47,7 +47,7 @@
 ## 📫 Connect
 
 <p align="center">
-  <a href="mailto:dineshpathro593@email.com"><img src="https://img.shields.io/badge/Email-FF3333?logo=gmail&logoColor=white&style=for-the-badge"></a>
+  <a href="mailto:mrdineshpathro@gmail.com"><img src="https://img.shields.io/badge/Email-FF3333?logo=gmail&logoColor=white&style=for-the-badge"></a>
 </p>
 
 ---
