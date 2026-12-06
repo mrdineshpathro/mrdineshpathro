@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="boot sequence">
+  <defs><linearGradient id="be" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#00FF99"/><stop offset="50%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#8A2BE2"/></linearGradient></defs>
+  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="1" y="1" width="998" height="278" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="998" height="278" rx="14" fill="none" stroke="url(#be)" stroke-width="1.6" opacity="0.85"/>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="0.1s" fill="freeze"/>
+    <text class="f" x="34" y="42" font-size="13" fill="#00FF99">dinesh@kali</text>
+    <text class="f" x="134" y="42" font-size="13" fill="#8b949e">:~$ ./boot.sh</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="0.50s" fill="freeze"/>
+    <text class="f" x="34" y="76" font-size="13" fill="#e6edf3">2.5.0-kali1-amd64</text>
+    <text class="f" x="966" y="76" font-size="12" fill="#00FF99" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="0.92s" fill="freeze"/>
+    <text class="f" x="34" y="102" font-size="13" fill="#e6edf3">Mounting /dev/secure ...............</text>
+    <text class="f" x="966" y="102" font-size="12" fill="#00FF99" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="1.34s" fill="freeze"/>
+    <text class="f" x="34" y="128" font-size="13" fill="#e6edf3">Loading python3 runtime .............</text>
+    <text class="f" x="966" y="128" font-size="12" fill="#00E5FF" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="1.76s" fill="freeze"/>
+    <text class="f" x="34" y="154" font-size="13" fill="#e6edf3">Starting network recon daemon .......</text>
+    <text class="f" x="966" y="154" font-size="12" fill="#00E5FF" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="2.18s" fill="freeze"/>
+    <text class="f" x="34" y="180" font-size="13" fill="#e6edf3">Applying firewall rules .............</text>
+    <text class="f" x="966" y="180" font-size="12" fill="#8A2BE2" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="2.60s" fill="freeze"/>
+    <text class="f" x="34" y="206" font-size="13" fill="#e6edf3">Loading security toolkit ............</text>
+    <text class="f" x="966" y="206" font-size="12" fill="#8A2BE2" text-anchor="end" letter-spacing="1.4">[ ok ]</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.18s" begin="3.02s" fill="freeze"/>
+    <text class="f" x="34" y="232" font-size="13" fill="#e6edf3">All systems nominal.</text>
+    <text class="f" x="966" y="232" font-size="12" fill="#FF2E88" text-anchor="end" letter-spacing="1.4">[ READY ]</text>
+  </g>
+</svg>

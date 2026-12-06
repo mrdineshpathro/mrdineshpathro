@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="26" viewBox="0 0 1000 26" role="img" aria-label="divider">
+  <defs><linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#00FF99" stop-opacity="0.1"/><stop offset="50%" stop-color="#00E5FF"/>
+    <stop offset="100%" stop-color="#8A2BE2" stop-opacity="0.1"/></linearGradient></defs>
+  <path d="M0,13 H180 l10,-8 h60 l10,8 H420 l12,9 h90 l12,-9 H740 l10,-8 h70 l10,8 H1000" fill="none" stroke="url(#cg)" stroke-width="1.6"/>
+  <circle cx="250" cy="5" r="2.5" fill="#00FF99"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="522" cy="22" r="2.5" fill="#FF2E88"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="810" cy="5" r="2.5" fill="#00E5FF"><animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/></circle>
+  <g><animateTransform attributeName="transform" type="translate" values="-40,0;1040,0" dur="4.5s" repeatCount="indefinite"/>
+    <circle cy="13" r="4" fill="#00FF99" opacity="0.85"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="orbiting accents">
+  <defs>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF99"/><stop offset="50%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#8A2BE2"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(500,75)">
+    <ellipse rx="430" ry="46" fill="none" stroke="url(#og)" stroke-width="1" opacity="0.38"/>
+    <ellipse rx="330" ry="35" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.28"/>
+    <ellipse rx="230" ry="25" fill="none" stroke="#FF2E88" stroke-width="1" opacity="0.24"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      <circle cx="430" cy="0" r="5" fill="#00FF99"><animate attributeName="r" values="4;6;4" dur="1.6s" repeatCount="indefinite"/></circle></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="13s" repeatCount="indefinite"/>
+      <circle cx="330" cy="0" r="4" fill="#00E5FF"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      <circle cx="230" cy="0" r="3.4" fill="#FF2E88"/></g>
+    <circle r="20" fill="#0d1117" stroke="url(#og)" stroke-width="2"/>
+    <text y="6" text-anchor="middle" font-size="18" font-family="monospace">🛡️</text>
+  </g>
+</svg>
