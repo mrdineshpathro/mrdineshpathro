@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="12" viewBox="0 0 1000 12" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#00FF99" stop-opacity="0"/>
+      <stop offset="12%"  stop-color="#00FF99"/>
+      <stop offset="34%"  stop-color="#00E5FF"/>
+      <stop offset="52%"  stop-color="#8A2BE2"/>
+      <stop offset="72%"  stop-color="#FF2E88"/>
+      <stop offset="90%"  stop-color="#FFB000"/>
+      <stop offset="100%" stop-color="#FFB000" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%"   dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+
+  <!-- soft glow copy -->
+  <rect x="0" y="3" width="1000" height="6" rx="3" fill="url(#line)" filter="url(#blur)" opacity="0.85"/>
+  <!-- crisp core -->
+  <rect x="0" y="5" width="1000" height="2" rx="1" fill="url(#line)"/>
+</svg>
