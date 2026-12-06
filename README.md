@@ -148,7 +148,6 @@
 
 <br>
 
-<sub>📱 <b>point your phone camera at the code</b> — it opens the channel instantly</sub>
 
 <br><br>
 
