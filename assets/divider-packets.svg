@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="20" viewBox="0 0 1000 20" role="img" aria-label="divider">
+  <style>@media (prefers-reduced-motion: reduce) { .pk { animation: none } }</style>
   <defs><linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0"/><stop offset="50%" stop-color="#FF2E88" stop-opacity="0.9"/>
     <stop offset="100%" stop-color="#FFB000" stop-opacity="0"/></linearGradient></defs>

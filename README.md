@@ -14,7 +14,7 @@
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/glitch-hero.svg" width="100%" alt="Dinesh Pathro — Ethical Hacker, Python, Linux" />
 
 <!-- ⌨️ colour-cycling tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=850&color=00E5FF&center=true&vCenter=true&width=780&height=60&lines=Hi%2C+I%27m+Dinesh+Pathro+%F0%9F%91%8B;Cybersecurity+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Python+%2F+Linux+Explorer+%F0%9F%90%A7;Ethical+Hacking+%26+Security+Research+%F0%9F%94%8D;Learn.+Build.+Secure.+Repeat.+%E2%9A%A1" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3400&pause=1600&color=00E5FF&center=true&vCenter=true&width=780&height=60&lines=Hi%2C+I%27m+Dinesh+Pathro+%F0%9F%91%8B;Cybersecurity+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Python+%2F+Linux+Explorer+%F0%9F%90%A7;Ethical+Hacking+%26+Security+Research+%F0%9F%94%8D;Learn.+Build.+Secure.+Repeat.+%E2%9A%A1" alt="Typing animation" />
 
 <!-- 🟢 pulsing status pills -->
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/status.svg" width="100%" alt="Status: online, secure, building, caffeinated" />
@@ -94,7 +94,7 @@
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/about.svg" width="100%" alt="About Dinesh Pathro: cybersecurity enthusiast, Python and Bash, Kali Linux, security automation" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=620&lines=%E2%9A%A1+Currently+exploring+network+security+%26+automation;%F0%9F%94%A7+Building+open+source+security+tools;%F0%9F%93%9A+Always+learning+something+new" alt="Currently" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=1400&color=8A2BE2&center=true&vCenter=true&width=620&lines=%E2%9A%A1+Currently+exploring+network+security+%26+automation;%F0%9F%94%A7+Building+open+source+security+tools;%F0%9F%93%9A+Always+learning+something+new" alt="Currently" />
 </div>
 
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/divider-packets.svg" width="100%" alt="" />
@@ -114,7 +114,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=FF2E88&center=true&vCenter=true&width=680&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2200&pause=1400&color=FF2E88&center=true&vCenter=true&width=680&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
 
 <br>
 
@@ -194,7 +194,7 @@
 <div align="center">
 
 <!-- 💬 colour-cycling quotes -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4200&pause=1500&color=00E5FF&center=true&vCenter=true&width=700&lines=%22Security+is+a+process%2C+not+a+product.%22+%F0%9F%94%90;%22Hack+to+learn%2C+not+to+harm.%22+%F0%9F%92%9A;%22Automate+the+boring.+Master+the+rest.%22+%E2%9A%99%EF%B8%8F" alt="Dev quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2200&pause=1400&color=00E5FF&center=true&vCenter=true&width=700&lines=%22Security+is+a+process%2C+not+a+product.%22+%F0%9F%94%90;%22Hack+to+learn%2C+not+to+harm.%22+%F0%9F%92%9A;%22Automate+the+boring.+Master+the+rest.%22+%E2%9A%99%EF%B8%8F" alt="Dev quote" />
 
 <br>
 
@@ -215,7 +215,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1&pause=1000&color=FF2E88&center=true&vCenter=true&repeat=false&width=700&height=50&lines=%E2%9A%A1+Let%27s+Build+Something+Secure+%E2%9A%A1" alt="Footer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=1400&color=FF2E88&center=true&vCenter=true&repeat=false&width=700&height=50&lines=%E2%9A%A1+Let%27s+Build+Something+Secure+%E2%9A%A1" alt="Footer" />
 
 <br>
 
