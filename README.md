@@ -41,7 +41,6 @@
   <a href="#-about-me">🧑‍🚀 About</a> ·
   <a href="#-tech-stack">🧰 Stack</a> ·
   <a href="#-youtube">🎬 YouTube</a> ·
-  <a href="#-pinned-work">📌 Work</a> ·
   <a href="#-contribution-snake">🐍 Snake</a> ·
   <a href="#-support-my-work">☕ Support</a>
 </samp>
@@ -155,41 +154,6 @@
 </div>
 
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/divider-packets.svg" width="100%" alt="" />
-
-## 📌 <samp>PINNED WORK</samp>
-
-<div align="center">
-
-<!-- 🔗 live star/fork counts — no third-party card host, nothing to rate-limit -->
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/mrdineshpathro?tab=repositories"><b>🛡️ Security Tools</b></a><br>
-      <sub>scripts &amp; utilities</sub><br><br>
-      <img src="https://img.shields.io/github/stars/mrdineshpathro/mrdineshpathro?style=flat-square&color=00FF99&labelColor=0d1117&label=%E2%AD%90" alt="stars" />
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/mrdineshpathro-dot/"><b>🐍 Python Labs</b></a><br>
-      <sub>automation experiments</sub><br><br>
-      <img src="https://img.shields.io/github/last-commit/mrdineshpathro/mrdineshpathro?style=flat-square&color=00E5FF&labelColor=0d1117&label=%E2%9A%A1" alt="last commit" />
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.youtube.com/@GithubHacker"><b>🎬 Tutorials</b></a><br>
-      <sub>video walkthroughs</sub><br><br>
-      <img src="https://img.shields.io/badge/-README-8A2BE2?style=flat-square&labelColor=0d1117&label=%F0%9F%93%84" alt="readme" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<img src="https://img.shields.io/github/repos/mrdineshpathro?style=for-the-badge&color=FFB000&labelColor=0d1117&label=%F0%9F%93%A6+REPOS" alt="Public repos" />
-<img src="https://img.shields.io/github/commit-activity/y/mrdineshpathro?style=for-the-badge&color=00FF99&labelColor=0d1117&label=%F0%9F%93%88+THIS+YEAR" alt="Commits this year" />
-<img src="https://img.shields.io/github/languages/top/mrdineshpathro/mrdineshpathro?style=for-the-badge&color=FF2E88&labelColor=0d1117&label=%F0%9F%8F%B7%EF%B8%8F+TOP+LANG" alt="Top language" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/divider-circuit.svg" width="100%" alt="" />
 
 ## 🐍 <samp>CONTRIBUTION SNAKE</samp>
 

@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Status: online, secure, building, caffeinated">
-  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace}</style>
+  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace}@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
   <g>
     <rect x="40" y="16" width="170" height="38" rx="19" fill="#0d1117" stroke="#00FF99" stroke-width="1.5"/>
     <rect x="40" y="16" width="170" height="38" rx="19" fill="#00FF99" opacity="0.12">

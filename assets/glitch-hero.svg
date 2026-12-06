@@ -2,7 +2,8 @@
   <defs>
     <linearGradient id="gbase" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00FF99"/><stop offset="40%" stop-color="#00E5FF"/>
-      <stop offset="75%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF2E88"/>
+      <stop offset="75%" stop-color="#8A2BE2"/><stop offset="88%" stop-color="#FF2E88"/>
+      <stop offset="100%" stop-color="#00FF99"/>
       <animate attributeName="x1" values="-100%" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0%" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
@@ -19,6 +20,7 @@
     .c { animation: gl2 3.6s infinite steps(1); }
     @keyframes sl { from{transform:translateY(-40px)} to{transform:translateY(200px)} }
     .scan { animation: sl 4.2s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { .r, .c, .scan { animation: none } }
   </style>
 
   <rect width="1000" height="180" rx="18" fill="#0d1117"/>
