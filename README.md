@@ -111,42 +111,67 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2200&pause=1400&color=FF2E88&center=true&vCenter=true&width=680&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
+<!-- big animated banner -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=3200&pause=1600&color=FF4D4D&center=true&vCenter=true&width=900&height=90&lines=GITHUB+HACKER" alt="GitHub Hacker" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1400&color=FF2E88&center=true&vCenter=true&width=820&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
 
 <br>
 
-<a href="https://www.youtube.com/@GithubHacker">
-  <img src="https://img.shields.io/badge/▶_Watch-Videos-FF4D4D?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch" />
-</a>
-&nbsp;
-<a href="https://www.youtube.com/@GithubHacker?sub_confirmation=1">
-  <img src="https://img.shields.io/badge/🔔_Subscribe-GithubHacker-FF2E88?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe" />
-</a>
-&nbsp;
-<a href="https://www.youtube.com/@GithubHacker/videos">
-  <img src="https://img.shields.io/badge/▶_Latest-0d1117?style=for-the-badge&logo=youtube&logoColor=FF4D4D" alt="Latest" />
-</a>
+<!-- stat chips -->
+<img src="https://img.shields.io/badge/▶_VIDEOS-FF4D4D?style=for-the-badge&logo=youtube&logoColor=white" alt="Videos" />
+<img src="https://img.shields.io/badge/🐧_LINUX-0d1117?style=for-the-badge&logo=linux&logoColor=FFB000" alt="Linux" />
+<img src="https://img.shields.io/badge/🐍_PYTHON-0d1117?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python" />
+<img src="https://img.shields.io/badge/🛡️_SECURITY-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00FF99" alt="Security" />
 
 <br><br>
 
-<!-- 🗂️ playlist grid — edit these three rows to feature your best series -->
-<table>
-  <tr>
-    <td align="center" width="33%">🐧<br><b>Linux for Hackers</b><br><sub>setup · hardening · tricks</sub></td>
-    <td align="center" width="33%">🐍<br><b>Python Security Tools</b><br><sub>scanners · automation</sub></td>
-    <td align="center" width="33%">🕸️<br><b>Network Recon</b><br><sub>nmap · wireshark</sub></td>
-  </tr>
-</table>
-
-<br>
-
-<!-- 🔗 scannable QR — generated locally, points at the channel -->
+<!-- big action buttons -->
 <a href="https://www.youtube.com/@GithubHacker">
-  <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/channel-qr.svg" width="148" alt="QR code for youtube.com/@GithubHacker" />
+  <img src="https://img.shields.io/badge/▶_WATCH_VIDEOS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch videos" height="42" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.youtube.com/@GithubHacker?sub_confirmation=1">
+  <img src="https://img.shields.io/badge/🔔_SUBSCRIBE-FF2E88?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe" height="42" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.youtube.com/@GithubHacker/videos">
+  <img src="https://img.shields.io/badge/▶_LATEST_UPLOAD-0d1117?style=for-the-badge&logo=youtube&logoColor=FF4D4D" alt="Latest upload" height="42" />
+</a>
+
+<br><br><br>
+
+<!-- 📱 LARGE scannable QR card -->
+<a href="https://www.youtube.com/@GithubHacker">
+  <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/channel-qr.svg" width="100%" alt="Scan this QR code to open the GitHub Hacker YouTube channel" />
 </a>
 
 <br>
-<sub>📱 scan to open the channel</sub>
+
+<sub>📱 <b>point your phone camera at the code</b> — it opens the channel instantly</sub>
+
+<br><br>
+
+<!-- series grid -->
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-FFB000?style=for-the-badge&logo=linux&logoColor=0d1117" alt="" height="30" /><br>
+      <b>🐧 Linux for Hackers</b><br>
+      <sub>setup · hardening · tricks</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-00E5FF?style=for-the-badge&logo=python&logoColor=0d1117" alt="" height="30" /><br>
+      <b>🐍 Python Security Tools</b><br>
+      <sub>scanners · automation</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/-8A2BE2?style=for-the-badge&logo=wireshark&logoColor=white" alt="" height="30" /><br>
+      <b>🕸️ Network Recon</b><br>
+      <sub>nmap · wireshark</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
