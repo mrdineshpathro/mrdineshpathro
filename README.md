@@ -112,9 +112,9 @@
 <div align="center">
 
 <!-- big animated banner -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=3200&pause=1600&color=FF4D4D&center=true&vCenter=true&width=900&height=90&lines=GITHUB+HACKER" alt="GitHub Hacker" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=3200&pause=1600&color=FF4D4D&center=true&vCenter=true&width=760&height=64&lines=GITHUB+HACKER" alt="GitHub Hacker" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1400&color=FF2E88&center=true&vCenter=true&width=820&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1400&color=FF2E88&center=true&vCenter=true&width=760&lines=Hacking+tutorials+%7C+Linux+tricks+%7C+Python+security+tools;New+episodes+every+week+%F0%9F%94%A5" alt="YouTube" />
 
 <br>
 
@@ -128,22 +128,22 @@
 
 <!-- big action buttons -->
 <a href="https://www.youtube.com/@GithubHacker">
-  <img src="https://img.shields.io/badge/▶_WATCH_VIDEOS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch videos" height="42" />
+  <img src="https://img.shields.io/badge/▶_WATCH_VIDEOS-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch videos" height="34" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.youtube.com/@GithubHacker?sub_confirmation=1">
-  <img src="https://img.shields.io/badge/🔔_SUBSCRIBE-FF2E88?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe" height="42" />
+  <img src="https://img.shields.io/badge/🔔_SUBSCRIBE-FF2E88?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe" height="34" />
 </a>
 &nbsp;&nbsp;
 <a href="https://www.youtube.com/@GithubHacker/videos">
-  <img src="https://img.shields.io/badge/▶_LATEST_UPLOAD-0d1117?style=for-the-badge&logo=youtube&logoColor=FF4D4D" alt="Latest upload" height="42" />
+  <img src="https://img.shields.io/badge/▶_LATEST_UPLOAD-0d1117?style=for-the-badge&logo=youtube&logoColor=FF4D4D" alt="Latest upload" height="34" />
 </a>
 
-<br><br><br>
+<br><br>
 
 <!-- 📱 LARGE scannable QR card -->
 <a href="https://www.youtube.com/@GithubHacker">
-  <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/channel-qr.svg" width="100%" alt="Scan this QR code to open the GitHub Hacker YouTube channel" />
+  <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/channel-qr.svg" width="78%" alt="Scan this QR code to open the GitHub Hacker YouTube channel" />
 </a>
 
 <br>
@@ -156,17 +156,17 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-FFB000?style=for-the-badge&logo=linux&logoColor=0d1117" alt="" height="30" /><br>
+      <img src="https://img.shields.io/badge/-FFB000?style=for-the-badge&logo=linux&logoColor=0d1117" alt="" height="24" /><br>
       <b>🐧 Linux for Hackers</b><br>
       <sub>setup · hardening · tricks</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-00E5FF?style=for-the-badge&logo=python&logoColor=0d1117" alt="" height="30" /><br>
+      <img src="https://img.shields.io/badge/-00E5FF?style=for-the-badge&logo=python&logoColor=0d1117" alt="" height="24" /><br>
       <b>🐍 Python Security Tools</b><br>
       <sub>scanners · automation</sub>
     </td>
     <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-8A2BE2?style=for-the-badge&logo=wireshark&logoColor=white" alt="" height="30" /><br>
+      <img src="https://img.shields.io/badge/-8A2BE2?style=for-the-badge&logo=wireshark&logoColor=white" alt="" height="24" /><br>
       <b>🕸️ Network Recon</b><br>
       <sub>nmap · wireshark</sub>
     </td>
