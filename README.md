@@ -78,43 +78,45 @@
 
 ---
 
-## 🧰 <samp>TECH&nbsp;STACK</samp>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,vscode,html,css,mysql&theme=dark&perline=9" alt="Tech stack" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-<img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Nmap-004088?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
-
-</div>
-
----
-
 ## 📊 <samp>GITHUB&nbsp;STATS</samp>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mrdineshpathro&show_icons=true&theme=chartreuse-dark&border_color=00FF99&title_color=00FF99&icon_color=00CCFF&hide_border=false&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdineshpathro&layout=compact&theme=chartreuse-dark&border_color=00FF99&title_color=00FF99&langs_count=8&hide_border=false" alt="Top languages" />
+<!-- 🌊 Animated section banner -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=620&lines=Numbers+don%27t+lie+%F0%9F%93%88;Consistency+%3E+Intensity+%F0%9F%94%A5" alt="Stats banner" />
+
+<br><br>
+
+<!-- 🏆 Trophy case -->
+<img src="https://github-profile-trophy.vercel.app/?username=mrdineshpathro&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="Trophies" />
+
+<br><br>
+
+<!-- ⚡ Core stats + top languages -->
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mrdineshpathro&show_icons=true&theme=chartreuse-dark&border_color=00FF99&title_color=00FF99&icon_color=00CCFF&text_color=c9d1d9&include_all_commits=true&count_private=true&rank_icon=github&hide=issues&custom_title=%F0%9F%9A%80%20Dinesh%27s%20GitHub%20Stats" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdineshpathro&layout=compact&theme=chartreuse-dark&border_color=00FF99&title_color=00FF99&text_color=c9d1d9&langs_count=8&custom_title=%F0%9F%92%BB%20Top%20Languages" alt="Top languages" />
 
 <br>
 
-<img width="94%" src="https://streak-stats.demolab.com/?user=mrdineshpathro&theme=chartreuse-dark&border=00FF99&ring=00CCFF&fire=FFB000&currStreakLabel=00FF99&sideLabels=00FF99&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+<!-- 🔥 Streak -->
+<img width="94%" src="https://streak-stats.demolab.com/?user=mrdineshpathro&theme=chartreuse-dark&border=00FF99&ring=00CCFF&fire=FFB000&currStreakLabel=00FF99&sideLabels=00FF99&date_format=j%20M%5B%20Y%5D&card_width=900" alt="GitHub streak" />
 
 <br>
 
-<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrdineshpathro&bg_color=0d1117&color=00FF99&line=8A2BE2&point=00CCFF&area=true&hide_border=false&radius=10" alt="Activity graph" />
+<!-- 📈 Activity graph -->
+<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrdineshpathro&bg_color=0d1117&color=00FF99&line=8A2BE2&point=00CCFF&area=true&area_color=00FF99&hide_border=false&radius=10&custom_title=%F0%9F%93%88%20Contribution%20Activity" alt="Activity graph" />
 
-<br>
+<br><br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=mrdineshpathro&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
+<!-- 🎯 Quick highlights -->
+<table>
+  <tr>
+    <td align="center">🏅<br><b>Security Tools</b><br><sub>Python &amp; Bash</sub></td>
+    <td align="center">🐧<br><b>Linux First</b><br><sub>Kali / Ubuntu</sub></td>
+    <td align="center">🎬<br><b>Content Creator</b><br><sub>GitHub Hacker</sub></td>
+    <td align="center">🤝<br><b>Open Source</b><br><sub>Always building</sub></td>
+  </tr>
+</table>
 
 </div>
 
