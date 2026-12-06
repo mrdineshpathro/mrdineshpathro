@@ -7,9 +7,6 @@
 
 <div align="center">
 
-<!-- 🌌 drifting starfield -->
-<img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/starfield.svg" width="100%" alt="" />
-
 <!-- 🕸️ glitch hero — RGB split on the name -->
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/glitch-hero.svg" width="100%" alt="Dinesh Pathro — Ethical Hacker, Python, Linux" />
 
@@ -218,7 +215,5 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=1400&color=FF2E88&center=true&vCenter=true&repeat=false&width=700&height=50&lines=%E2%9A%A1+Let%27s+Build+Something+Secure+%E2%9A%A1" alt="Footer" />
 
 <br>
-
-<img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/starfield.svg" width="60%" alt="" />
 
 </div>
