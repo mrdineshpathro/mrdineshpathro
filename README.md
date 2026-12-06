@@ -152,27 +152,6 @@
 
 <br><br>
 
-<!-- series grid -->
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-FFB000?style=for-the-badge&logo=linux&logoColor=0d1117" alt="" height="24" /><br>
-      <b>🐧 Linux for Hackers</b><br>
-      <sub>setup · hardening · tricks</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-00E5FF?style=for-the-badge&logo=python&logoColor=0d1117" alt="" height="24" /><br>
-      <b>🐍 Python Security Tools</b><br>
-      <sub>scanners · automation</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://img.shields.io/badge/-8A2BE2?style=for-the-badge&logo=wireshark&logoColor=white" alt="" height="24" /><br>
-      <b>🕸️ Network Recon</b><br>
-      <sub>nmap · wireshark</sub>
-    </td>
-  </tr>
-</table>
-
 </div>
 
 <img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/divider-packets.svg" width="100%" alt="" />
