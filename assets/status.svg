@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Status: online, secure, building, caffeinated">
+  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace}</style>
+  <g>
+    <rect x="40" y="16" width="170" height="38" rx="19" fill="#0d1117" stroke="#00FF99" stroke-width="1.5"/>
+    <rect x="40" y="16" width="170" height="38" rx="19" fill="#00FF99" opacity="0.12">
+      <animate attributeName="opacity" values="0.05;0.22;0.05" dur="3s" begin="-0.1s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="66" cy="35" r="5" fill="#00FF99"><animate attributeName="r" values="4;6;4" dur="2s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <text x="84" y="40" font-size="13" fill="#e6edf3" font-family="'JetBrains Mono',monospace" letter-spacing="1.2">ONLINE</text>
+    <text x="190" y="40" font-size="14">🟢</text>
+  </g><g>
+    <rect x="290" y="16" width="170" height="38" rx="19" fill="#0d1117" stroke="#00E5FF" stroke-width="1.5"/>
+    <rect x="290" y="16" width="170" height="38" rx="19" fill="#00E5FF" opacity="0.12">
+      <animate attributeName="opacity" values="0.05;0.22;0.05" dur="3s" begin="-1.0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="316" cy="35" r="5" fill="#00E5FF"><animate attributeName="r" values="4;6;4" dur="2s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <text x="334" y="40" font-size="13" fill="#e6edf3" font-family="'JetBrains Mono',monospace" letter-spacing="1.2">SECURE</text>
+    <text x="440" y="40" font-size="14">🛡️</text>
+  </g><g>
+    <rect x="540" y="16" width="170" height="38" rx="19" fill="#0d1117" stroke="#8A2BE2" stroke-width="1.5"/>
+    <rect x="540" y="16" width="170" height="38" rx="19" fill="#8A2BE2" opacity="0.12">
+      <animate attributeName="opacity" values="0.05;0.22;0.05" dur="3s" begin="-1.8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="566" cy="35" r="5" fill="#8A2BE2"><animate attributeName="r" values="4;6;4" dur="2s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <text x="584" y="40" font-size="13" fill="#e6edf3" font-family="'JetBrains Mono',monospace" letter-spacing="1.2">BUILDING</text>
+    <text x="690" y="40" font-size="14">⚡</text>
+  </g><g>
+    <rect x="790" y="16" width="170" height="38" rx="19" fill="#0d1117" stroke="#FFB000" stroke-width="1.5"/>
+    <rect x="790" y="16" width="170" height="38" rx="19" fill="#FFB000" opacity="0.12">
+      <animate attributeName="opacity" values="0.05;0.22;0.05" dur="3s" begin="-2.6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="816" cy="35" r="5" fill="#FFB000"><animate attributeName="r" values="4;6;4" dur="2s" begin="-2.6s" repeatCount="indefinite"/></circle>
+    <text x="834" y="40" font-size="13" fill="#e6edf3" font-family="'JetBrains Mono',monospace" letter-spacing="1.2">CAFFEINATED</text>
+    <text x="940" y="40" font-size="14">☕</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-label="Dinesh Pathro">
+  <defs>
+    <linearGradient id="gbase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF99"/><stop offset="40%" stop-color="#00E5FF"/>
+      <stop offset="75%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF2E88"/>
+      <animate attributeName="x1" values="-100%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="b"><rect width="1000" height="180"/></clipPath>
+    <filter id="blur3"><feGaussianBlur stdDeviation="1.1"/></filter>
+  </defs>
+  <style>
+    .n { font-family:'JetBrains Mono','Fira Code',ui-monospace,Menlo,monospace; font-size:64px; font-weight:800; letter-spacing:2px; }
+    .k { font-family:'JetBrains Mono',monospace; font-size:14px; letter-spacing:6px; fill:#8b949e; }
+    /* glitch: red copy jitters left, cyan copy jitters right, in short bursts */
+    @keyframes gl1 { 0%,88%,100%{transform:translate(0,0)} 89%{transform:translate(-4px,1px)} 91%{transform:translate(3px,-1px)} 93%{transform:translate(-2px,0)} }
+    @keyframes gl2 { 0%,86%,100%{transform:translate(0,0)} 87%{transform:translate(4px,-1px)} 90%{transform:translate(-3px,1px)} 92%{transform:translate(2px,0)} }
+    .r { animation: gl1 3.6s infinite steps(1); }
+    .c { animation: gl2 3.6s infinite steps(1); }
+    @keyframes sl { from{transform:translateY(-40px)} to{transform:translateY(200px)} }
+    .scan { animation: sl 4.2s linear infinite; }
+  </style>
+
+  <rect width="1000" height="180" rx="18" fill="#0d1117"/>
+
+  <text class="k" x="500" y="40" text-anchor="middle">// ETHICAL HACKER · PYTHON · LINUX //</text>
+
+  <!-- glitch layers -->
+  <g clip-path="url(#b)">
+    <text class="n r" x="500" y="112" text-anchor="middle" fill="#FF2E88" opacity="0.55" filter="url(#blur3)">DINESH PATHRO</text>
+    <text class="n c" x="500" y="112" text-anchor="middle" fill="#00E5FF" opacity="0.55" filter="url(#blur3)">DINESH PATHRO</text>
+    <text class="n" x="500" y="112" text-anchor="middle" fill="url(#gbase)">DINESH PATHRO</text>
+  </g>
+
+  <rect class="scan" x="0" y="0" width="1000" height="2" fill="#00FF99" opacity="0.10"/>
+
+  <text class="k" x="500" y="150" text-anchor="middle" font-size="13">🛡️ SECURITY RESEARCHER  ·  🐍 AUTOMATION  ·  🎬 CREATOR</text>
+</svg>

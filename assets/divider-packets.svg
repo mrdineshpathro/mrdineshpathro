@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="20" viewBox="0 0 1000 20" role="img" aria-label="divider">
+  <defs><linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0"/><stop offset="50%" stop-color="#FF2E88" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#FFB000" stop-opacity="0"/></linearGradient></defs>
+  <line x1="0" y1="10" x2="1000" y2="10" stroke="url(#pg)" stroke-width="1.2"/>
+  <rect x="0" y="7" width="26" height="6" rx="3" fill="#00FF99"><animate attributeName="x" values="-30;1010" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="8" width="16" height="4" rx="2" fill="#00E5FF"><animate attributeName="x" values="-20;1010" dur="4.6s" begin="1.2s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="8" width="10" height="4" rx="2" fill="#FFB000"><animate attributeName="x" values="-14;1010" dur="5.8s" begin="2.6s" repeatCount="indefinite"/></rect>
+</svg>
