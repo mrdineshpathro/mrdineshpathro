@@ -78,50 +78,6 @@
 
 ---
 
-## 📊 <samp>GITHUB&nbsp;STATS</samp>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=620&lines=Numbers+don%27t+lie+%F0%9F%93%88;Consistency+%3E+Intensity+%F0%9F%94%A5" alt="Stats banner" />
-
-<br><br>
-
-<!-- 🔥 Streak — always online, no rate limits -->
-<img width="94%" src="https://streak-stats.demolab.com/?user=mrdineshpathro&theme=chartreuse-dark&border=00FF99&ring=00CCFF&fire=FFB000&currStreakLabel=00FF99&sideLabels=00FF99&date_format=j%20M%5B%20Y%5D&card_width=900" alt="GitHub streak" />
-
-<br><br>
-
-<!-- 🏅 Live counters — Shields.io infra, always online -->
-<p>
-  <img src="https://img.shields.io/github/stars/mrdineshpathro?style=for-the-badge&color=FFB000&labelColor=0d1117&label=%E2%AD%90+STARS" alt="Stars" />
-  <img src="https://img.shields.io/github/followers/mrdineshpathro?style=for-the-badge&color=00CCFF&labelColor=0d1117&label=%F0%9F%A4%9D+FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/commit-activity/t/mrdineshpathro?style=for-the-badge&color=00FF99&labelColor=0d1117&label=%F0%9F%93%A6+COMMITS" alt="Total commits" />
-  <img src="https://img.shields.io/github/last-commit/mrdineshpathro/mrdineshpathro?style=for-the-badge&color=8A2BE2&labelColor=0d1117&label=%E2%9A%A1+LAST+PUSH" alt="Last commit" />
-</p>
-
-<br>
-
-<!-- 🎯 Highlights -->
-<table>
-  <tr>
-    <td align="center">🏅<br><b>Security Tools</b><br><sub>Python &amp; Bash</sub></td>
-    <td align="center">🐧<br><b>Linux First</b><br><sub>Kali / Ubuntu</sub></td>
-    <td align="center">🎬<br><b>Content Creator</b><br><sub>GitHub Hacker</sub></td>
-    <td align="center">🤝<br><b>Open Source</b><br><sub>Always building</sub></td>
-  </tr>
-</table>
-
-<br>
-
-<!-- 🔗 Live profile link -->
-<a href="https://github.com/mrdineshpathro">
-  <img src="https://img.shields.io/badge/View_Full_Profile-0d1117?style=for-the-badge&logo=github&logoColor=00FF99&label=GitHub&labelColor=8A2BE2" alt="View full profile" />
-</a>
-
-</div>
-
----
-
 ## 🐍 <samp>CONTRIBUTION&nbsp;SNAKE</samp>
 
 <div align="center">
