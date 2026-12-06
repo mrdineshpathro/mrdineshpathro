@@ -18,6 +18,7 @@
     .r2 { animation: slideR 30s linear infinite; }
     @keyframes slideL { from { transform: translateX(0) } to { transform: translateX(-1712px) } }
     @keyframes slideR { from { transform: translateX(-1712px) } to { transform: translateX(0) } }
+  @media (prefers-reduced-motion: reduce) { .r1, .r2 { animation: none } }
   </style>
 
   <rect width="1000" height="150" fill="#0d1117" rx="18"/>

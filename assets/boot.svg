@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="boot sequence">
   <defs><linearGradient id="be" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#00FF99"/><stop offset="50%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#8A2BE2"/></linearGradient></defs>
-  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style>
+  <style>.f{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
   <rect x="1" y="1" width="998" height="278" rx="14" fill="#0d1117"/>
   <rect x="1" y="1" width="998" height="278" rx="14" fill="none" stroke="url(#be)" stroke-width="1.6" opacity="0.85"/>
   <g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.3s" begin="0.1s" fill="freeze"/>
