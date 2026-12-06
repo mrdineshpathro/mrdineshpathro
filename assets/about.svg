@@ -22,8 +22,8 @@
 
   <style>
     .font { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
-    @keyframes flicker { 0%,95%,100% { opacity:1 } 96% { opacity:.9 } 97% { opacity:1 } 98% { opacity:.94 } }
-    .term { animation: flicker 8s ease-in-out infinite; }
+    @keyframes flicker { 0%,92%,100% { opacity:1 } 94% { opacity:.965 } 96% { opacity:.99 } 98% { opacity:.975 } }
+    .term { animation: flicker 9s ease-in-out infinite; }
     @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
     .cursor { animation: blink 1.05s steps(1) infinite; }
     .marq text { font-family:'JetBrains Mono',monospace; fill:#00FF99; font-size:12.5px; }
@@ -48,98 +48,52 @@
 
     <g clip-path="url(#body)" opacity="0">
       <animate attributeName="opacity" values="0;1;1;0.30" dur="3.4s" begin="0.5s" fill="freeze"/>
-    <text xml:space="preserve" x="12" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.0s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="33" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.42s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="54" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-0.84s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="75" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.26s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="96" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-1.68s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="117" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.1s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="138" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.52s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="159" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-2.94s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="180" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.36s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="201" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-3.78s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="222" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.2s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="243" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-4.62s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="264" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-5.04s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="285" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.0s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="306" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.42s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="327" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.84s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="348" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.26s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="369" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.68s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="390" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.1s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="411" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.52s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="432" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.94s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="453" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.36s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="474" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.78s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="495" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.2s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="516" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.62s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="537" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-5.04s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="558" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.0s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="579" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.42s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="600" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.84s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="621" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.26s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="642" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.68s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="663" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.1s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="684" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.52s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="705" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.94s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="726" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-3.36s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="747" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.78s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="768" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-4.2s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="789" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.62s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="810" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-5.04s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="831" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-0.0s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="852" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.42s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="873" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.84s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="894" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-1.26s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="915" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.68s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="936" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-2.1s" repeatCount="indefinite"/>
-    <text xml:space="preserve" x="957" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
-    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.52s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="12" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.0s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="33" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.42s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="54" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-0.84s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="75" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.26s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="96" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-1.68s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="117" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.1s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="138" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.52s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="159" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-2.94s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="180" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.36s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="201" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-3.78s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="222" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.2s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="243" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-4.62s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="264" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-5.04s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="285" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.0s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="306" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.42s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="327" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.84s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="348" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.26s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="369" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.68s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="390" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.1s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="411" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.52s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="432" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.94s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="453" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.36s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="474" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.78s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="495" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.2s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="516" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.62s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="537" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-5.04s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="558" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.0s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="579" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.42s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="600" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.84s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="621" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.26s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="642" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.68s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="663" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.1s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="684" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.52s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="705" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.94s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="726" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-3.36s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="747" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.78s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="768" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-4.2s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="789" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.62s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="810" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-5.04s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="831" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-0.0s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="852" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.42s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="873" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.84s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="894" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-1.26s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="915" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.68s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="936" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-2.1s" repeatCount="indefinite"/></text>
+    <text xml:space="preserve" x="957" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000<animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.52s" repeatCount="indefinite"/></text>
     </g>
 
     <rect x="1" y="1" width="998" height="50" rx="22" fill="#161b22"/>
