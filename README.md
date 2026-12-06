@@ -70,21 +70,9 @@
 
 ## 🧑‍🚀 <samp>ABOUT ME</samp>
 
-```bash
-┌──(dinesh㉿kali)-[~]
-└─$ whoami
-
-  ├─ 👤 Name        : Dinesh Pathro
-  ├─ 🛡️  Role        : Cybersecurity Enthusiast
-  ├─ 🔍 Interests   : Ethical Hacking & Security Research
-  ├─ 🐍 Languages   : Python, Bash, HTML
-  ├─ 🐧 Environment : Linux / Kali Linux
-  ├─ ⚙️  Focus       : Security Tools & Automation
-  ├─ 🎬 Channel     : GitHub Hacker (YouTube)
-  └─ 💡 Mindset     : Learn. Build. Improve. Secure.
-
-└─$ echo "Let's make the web a safer place 🚀"
-```
+<!-- 🔥 Extreme-animation identity terminal — matrix rain, typed rows,
+     animated skill bars, light sweep, scanline, marquee. Own SVG, no host. 🔥 -->
+<img src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/main/assets/about.svg" width="100%" alt="About Dinesh Pathro: cybersecurity enthusiast, Python and Bash, Kali Linux, security automation, GitHub Hacker channel" />
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=620&lines=%E2%9A%A1+Currently+exploring+network+security+%26+automation;%F0%9F%94%A7+Building+open+source+security+tools;%F0%9F%93%9A+Always+learning+something+new" alt="Currently" />

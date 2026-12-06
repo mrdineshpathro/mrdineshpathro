@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" role="img" aria-label="About Dinesh Pathro — cybersecurity enthusiast, Python and Bash, Kali Linux, focused on security automation">
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF99"/><stop offset="33%" stop-color="#00E5FF"/>
+      <stop offset="66%" stop-color="#8A2BE2"/><stop offset="100%" stop-color="#FF2E88"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF99" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF99" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00FF99" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/><stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/><stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="glow2" x="-60%" y="-250%" width="220%" height="600%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="frame"><rect width="1000" height="530" rx="22"/></clipPath>
+    <clipPath id="body"><rect x="1" y="52" width="998" height="432"/></clipPath>
+  </defs>
+
+  <style>
+    .font { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    @keyframes flicker { 0%,95%,100% { opacity:1 } 96% { opacity:.9 } 97% { opacity:1 } 98% { opacity:.94 } }
+    .term { animation: flicker 8s ease-in-out infinite; }
+    @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    @keyframes slide { from { transform:translateX(0) } to { transform:translateX(-780px) } }
+    .marq { animation: slide 18s linear infinite; }
+    @keyframes rot { to { transform:rotate(360deg) } }
+    .spin { animation: rot 16s linear infinite; transform-origin: 950px 96px; }
+    @keyframes scan { from { transform:translateY(0) } to { transform:translateY(530px) } }
+    .scan { animation: scan 5.5s linear infinite; }
+  </style>
+
+  <g class="term">
+    <rect x="1" y="1" width="998" height="528" rx="22" fill="#0d1117"/>
+    <rect x="1" y="1" width="998" height="528" rx="22" fill="none" stroke="url(#edge)" stroke-width="2" opacity="0.9"/>
+
+    <!-- ══ MATRIX RAIN ══ -->
+    <g clip-path="url(#body)" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0.30" dur="3.4s" begin="0.5s" fill="freeze"/>
+    <text xml:space="preserve" x="12" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.0s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="33" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.42s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="54" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-0.84s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="75" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.26s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="96" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-1.68s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="117" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.1s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="138" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.52s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="159" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-2.94s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="180" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.36s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="201" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-3.78s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="222" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.2s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="243" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-4.62s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="264" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-5.04s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="285" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.0s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="306" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.42s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="327" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-0.84s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="348" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.26s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="369" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-1.68s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="390" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.1s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="411" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.52s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="432" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-2.94s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="453" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.36s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="474" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-3.78s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="495" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.2s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="516" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-4.62s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="537" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-5.04s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="558" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.0s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="579" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.42s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="600" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-0.84s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="621" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.26s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="642" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-1.68s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="663" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}[]&lt;&gt;/$#@</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.1s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="684" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;/#*%1}]&gt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-2.52s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="705" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$*0}&lt;$*0}</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-2.94s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="726" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*1]$&amp;{&lt;#%</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-3.36s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="747" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0]#0]#0]#</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-3.78s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="768" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}$0&lt;*}$0&lt;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-4.2s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="789" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;&amp;]*[@}#{</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-4.62s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="810" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">${#}@[*]&amp;</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-5.04s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="831" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*&lt;0$}*&lt;0$</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.7s" begin="-0.0s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="852" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">0#]0#]0#]</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.25s" begin="-0.42s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="873" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">}%#&lt;{&amp;$]1</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="8.8s" begin="-0.84s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="894" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">&lt;}0*$&lt;}0*</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="5.5s" begin="-1.26s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="915" y="0" font-size="12" fill="#00E5FF" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">$&gt;]}1%*#/</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.05s" begin="-1.68s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="936" y="0" font-size="12" fill="#8A2BE2" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">*@#$/&gt;&lt;][</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="6.6s" begin="-2.1s" repeatCount="indefinite"/>
+    <text xml:space="preserve" x="957" y="0" font-size="12" fill="#00FF99" opacity="0.28" letter-spacing="6" style="writing-mode:vertical-rl">000000000</text>
+    <animateTransform attributeName="transform" type="translate" values="0,-170;0,570" dur="7.15s" begin="-2.52s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- ══ title bar ══ -->
+    <rect x="1" y="1" width="998" height="50" rx="22" fill="#161b22"/>
+    <rect x="1" y="30" width="998" height="21" fill="#161b22"/>
+    <line x1="1" y1="51" x2="999" y2="51" stroke="#30363d" stroke-width="1"/>
+    <circle cx="28" cy="26" r="6" fill="#FF4D4D"/>
+    <circle cx="48" cy="26" r="6" fill="#FFB000"/>
+    <circle cx="68" cy="26" r="6" fill="#00FF99"/>
+    <text class="font" x="500" y="31" text-anchor="middle" font-size="12" fill="#8b949e" letter-spacing="1">dinesh@kali: ~/about — zsh</text>
+
+    <!-- radar -->
+    <g class="spin" opacity="0.5">
+      <circle cx="950" cy="96" r="16" fill="none" stroke="#00E5FF" stroke-width="1" stroke-dasharray="4 8"/>
+    </g>
+    <circle cx="950" cy="96" r="4" fill="#00FF99">
+      <animate attributeName="r" values="3;6;3" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ══ whoami prompt ══ -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.30s" fill="freeze"/>
+      <text class="font" x="34" y="84" font-size="15"><tspan fill="#00FF99">dinesh@kali</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+    </g>
+
+    <!-- ══ identity rows ══ -->
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="2.30s" fill="freeze"/>
+      <text x="34" y="118" font-size="14">👤</text>
+      <text class="font" x="66" y="118" font-size="13" fill="#00FF99" letter-spacing="1.2">NAME</text>
+      <text class="font" x="202" y="118" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="118" font-size="13.5" fill="#ffffff">Dinesh Pathro</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="2.47s" fill="freeze"/>
+      <text x="34" y="150" font-size="14">🛡️</text>
+      <text class="font" x="66" y="150" font-size="13" fill="#00E5FF" letter-spacing="1.2">ROLE</text>
+      <text class="font" x="202" y="150" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="150" font-size="13.5" fill="#ffffff">Cybersecurity</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="2.64s" fill="freeze"/>
+      <text x="34" y="182" font-size="14">🔍</text>
+      <text class="font" x="66" y="182" font-size="13" fill="#8A2BE2" letter-spacing="1.2">INTERESTS</text>
+      <text class="font" x="202" y="182" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="182" font-size="13.5" fill="#ffffff">Ethical Hacking</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="2.81s" fill="freeze"/>
+      <text x="34" y="214" font-size="14">🐍</text>
+      <text class="font" x="66" y="214" font-size="13" fill="#FF2E88" letter-spacing="1.2">LANGUAGES</text>
+      <text class="font" x="202" y="214" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="214" font-size="13.5" fill="#ffffff">Python · Bash · HTML</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="2.98s" fill="freeze"/>
+      <text x="34" y="246" font-size="14">🐧</text>
+      <text class="font" x="66" y="246" font-size="13" fill="#FFB000" letter-spacing="1.2">ENVIRONMENT</text>
+      <text class="font" x="202" y="246" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="246" font-size="13.5" fill="#ffffff">Kali / Linux</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="3.15s" fill="freeze"/>
+      <text x="34" y="278" font-size="14">⚙️</text>
+      <text class="font" x="66" y="278" font-size="13" fill="#00FF99" letter-spacing="1.2">FOCUS</text>
+      <text class="font" x="202" y="278" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="278" font-size="13.5" fill="#ffffff">Security Automation</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="3.32s" fill="freeze"/>
+      <text x="34" y="310" font-size="14">🎬</text>
+      <text class="font" x="66" y="310" font-size="13" fill="#FF4D4D" letter-spacing="1.2">CHANNEL</text>
+      <text class="font" x="202" y="310" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="310" font-size="13.5" fill="#ffffff">GitHub Hacker</text>
+    </g>
+    <g opacity="0" fill="#e6edf3">
+      <animate attributeName="opacity" values="0;1" dur="0.26s" begin="3.49s" fill="freeze"/>
+      <text x="34" y="342" font-size="14">💡</text>
+      <text class="font" x="66" y="342" font-size="13" fill="#00E5FF" letter-spacing="1.2">MINDSET</text>
+      <text class="font" x="202" y="342" font-size="13" fill="#484f58">▸</text>
+      <text class="font" x="224" y="342" font-size="13.5" fill="#ffffff">Build. Secure.</text>
+    </g>
+
+    <!-- ══ cat skills.json ══ -->
+    <text class="font" x="34" y="384" font-size="15" opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="3.80s" fill="freeze"/>
+      <tspan fill="#00FF99">dinesh@kali</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">cat skills.json</tspan><tspan class="cursor" fill="#FF2E88"> ▊</tspan>
+    </text>
+
+    <!-- ══ skill bars ══ -->
+    <g>
+      <text class="font" x="34" y="414" font-size="11" fill="#8b949e" letter-spacing="1.6">PYTHON</text>
+      <text class="font" x="210" y="414" font-size="11" fill="#00FF99" text-anchor="end">88%</text>
+      <rect x="34" y="424" width="176" height="7" rx="3.5" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <rect x="34" y="424" width="0" height="7" rx="3.5" fill="#00FF99">
+        <animate attributeName="width" values="0;155" dur="1.2s" begin="4.40s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </rect>
+      <rect x="34" y="424" width="0" height="7" rx="3.5" fill="#00FF99" opacity="0.6" filter="url(#glow2)">
+        <animate attributeName="width" values="0;155" dur="1.2s" begin="4.40s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <text class="font" x="270" y="414" font-size="11" fill="#8b949e" letter-spacing="1.6">BASH</text>
+      <text class="font" x="446" y="414" font-size="11" fill="#00E5FF" text-anchor="end">80%</text>
+      <rect x="270" y="424" width="176" height="7" rx="3.5" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <rect x="270" y="424" width="0" height="7" rx="3.5" fill="#00E5FF">
+        <animate attributeName="width" values="0;141" dur="1.2s" begin="4.56s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </rect>
+      <rect x="270" y="424" width="0" height="7" rx="3.5" fill="#00E5FF" opacity="0.6" filter="url(#glow2)">
+        <animate attributeName="width" values="0;141" dur="1.2s" begin="4.56s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <text class="font" x="506" y="414" font-size="11" fill="#8b949e" letter-spacing="1.6">LINUX</text>
+      <text class="font" x="682" y="414" font-size="11" fill="#8A2BE2" text-anchor="end">92%</text>
+      <rect x="506" y="424" width="176" height="7" rx="3.5" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <rect x="506" y="424" width="0" height="7" rx="3.5" fill="#8A2BE2">
+        <animate attributeName="width" values="0;162" dur="1.2s" begin="4.72s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </rect>
+      <rect x="506" y="424" width="0" height="7" rx="3.5" fill="#8A2BE2" opacity="0.6" filter="url(#glow2)">
+        <animate attributeName="width" values="0;162" dur="1.2s" begin="4.72s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <text class="font" x="742" y="414" font-size="11" fill="#8b949e" letter-spacing="1.6">SECURITY</text>
+      <text class="font" x="918" y="414" font-size="11" fill="#FF2E88" text-anchor="end">85%</text>
+      <rect x="742" y="424" width="176" height="7" rx="3.5" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+      <rect x="742" y="424" width="0" height="7" rx="3.5" fill="#FF2E88">
+        <animate attributeName="width" values="0;150" dur="1.2s" begin="4.88s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </rect>
+      <rect x="742" y="424" width="0" height="7" rx="3.5" fill="#FF2E88" opacity="0.6" filter="url(#glow2)">
+        <animate attributeName="width" values="0;150" dur="1.2s" begin="4.88s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- ══ sweep + scanline ══ -->
+    <rect x="0" y="52" width="130" height="432" fill="url(#sweep)" clip-path="url(#body)">
+      <animate attributeName="x" values="-150;1010" dur="6.5s" begin="4.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect class="scan" x="1" y="52" width="998" height="2" fill="#00FF99" opacity="0.07" clip-path="url(#body)"/>
+
+    <!-- ══ footer marquee ══ -->
+    <rect x="1" y="484" width="998" height="45" fill="#161b22"/>
+    <line x1="1" y1="484" x2="999" y2="484" stroke="#30363d" stroke-width="1"/>
+    <g clip-path="url(#body)">
+      <text class="font marq" x="0" y="512" font-size="12.5" fill="#00FF99" letter-spacing="3">LEARN · BUILD · IMPROVE · SECURE · REPEAT · LEARN · BUILD · IMPROVE · SECURE · REPEAT · LEARN · BUILD · IMPROVE · SECURE · REPEAT · </text>
+    </g>
+    <rect x="1" y="484" width="80" height="45" fill="url(#fadeL)"/>
+    <rect x="919" y="484" width="80" height="45" fill="url(#fadeR)"/>
+  </g>
+</svg>
