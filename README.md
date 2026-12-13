@@ -8,10 +8,6 @@ I'm a cybersecurity enthusiast who enjoys exploring Python, Linux, and security 
 - Python and Bash
 - Linux and open-source security tools
 
-## Tools I use
-
-Python · Bash · Kali Linux · Nmap · Wireshark · Git · Docker · MySQL
-
 ## Find me online
 
 - [GitHub](https://github.com/mrdineshpathro)
