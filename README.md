@@ -20,7 +20,15 @@ Python · Bash · Kali Linux · Nmap · Wireshark · Git · Docker · MySQL
 
 ## Contribution activity
 
-![GitHub contribution activity](https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/output/github-contribution-grid-snake.svg)
+[![Dinesh's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mrdineshpathro&theme=github-compact)](https://github.com/mrdineshpathro)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution activity snake" src="https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/output/github-contribution-grid-snake.svg" />
+</picture>
+
+[View all contributions on GitHub](https://github.com/mrdineshpathro?tab=overview#contributions)
 
 ## Support
 
