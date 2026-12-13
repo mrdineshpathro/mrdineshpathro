@@ -18,6 +18,10 @@ Python · Bash · Kali Linux · Nmap · Wireshark · Git · Docker · MySQL
 - [YouTube — GitHub Hacker](https://www.youtube.com/@GithubHacker)
 - [Instagram](https://www.instagram.com/mr_dineshpatro)
 
+## Contribution activity
+
+![GitHub contribution activity](https://raw.githubusercontent.com/mrdineshpathro/mrdineshpathro/output/github-contribution-grid-snake.svg)
+
 ## Support
 
 If you enjoy my work, you can [buy me a coffee](https://buymeacoffee.com/mrdineshpathro).
